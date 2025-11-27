@@ -18,3 +18,7 @@ Git Commands are written here:
 
 6) git commit -m "message"
   --commiting the files to the branch with message
+
+7) git restore filename
+  -- it restores the deleted file , when someone deletes the files accidently.
+     we use restores command to get back
