@@ -34,4 +34,9 @@ Git Commands are written here:
 10) git revert "commit hash"
   --whatever the files we deleted permanently, we can getback by using the commit hash and revert command
 
-11) 
+11) git checkout dev
+  -- is used to switch the existing branch without -b
+
+12) git clone
+   -- it is a command copying the repo from github
+      github clone <url>
