@@ -22,3 +22,7 @@ Git Commands are written here:
 7) git restore filename
   -- it restores the deleted file , when someone deletes the files accidently.
      we use restores command to get back
+
+8) git restore --staged filename
+  --when we added files accidently from untracked to the staging,and we want 
+    revert back from staging to the untracked we use this command
