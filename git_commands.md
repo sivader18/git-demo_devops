@@ -26,3 +26,12 @@ Git Commands are written here:
 8) git restore --staged filename
   --when we added files accidently from untracked to the staging,and we want 
     revert back from staging to the untracked we use this command
+
+9) git log
+  -- what are the commits happened from beginning ,simply shows the commit history
+  --it contain commit hash, author who did the change, message
+
+10) git revert "commit hash"
+  --whatever the files we deleted permanently, we can getback by using the commit hash and revert command
+
+11) 
